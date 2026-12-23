@@ -2,7 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "0cc3dd41cb24a5583118a4367aee09e853223a3ecc6c56408018b36478eef257"
+hash = "9d17c99f2db3fa95da1917b876ea7cc1b2ad2d1bfd311a1db011e3fac420712c"
+
+[[files]]
+file = "mods/prototech-materials.jar"
+hash = "3b9d2b84f14f37fc7a2a51664bcfdbd6f57e498b4473e06c6f8d6b0679bae9c9"
 
 [[files]]
 file = "mods/jade.pw.toml"

@@ -22,7 +22,7 @@ hash = "ff5474a8912f11d235240a131e78638f4ed865a61d89e108c611a6ff5ab55f81"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "946c565d3a2f7064a24dfbcccfadecab41f0196def2ffabc7bcbd2465eb74830"
+hash = "12a5bc8182db44ceede58bbf99802c00d60cf9f21b93ddc3e6650f07bc50bbfa"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"

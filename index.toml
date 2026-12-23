@@ -33,13 +33,28 @@ file = "config/ftbquests/quests/lang/ru_ru.snbt"
 hash = "f1a72985745f64a379d9ea2e678479e88b3637e06199e7b50a21039fd00dc549"
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "244a1b1ab73cdba6b0626b1e60b1a5d95aed09fd6bc93d8f27c0c55d8df9b5d1"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "a9cf5a6e1c1311a2f2cfb104e8c1e4677c0b8e7a390adc94cce3fc2c1f945df3"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "720252608f666a4f2b07a35d11f21f383f6e1e617ce98bceebaa107baa775e99"
+metafile = true
+
+[[files]]
 file = "mods/architectury.pw.toml"
 hash = "987f79ffe4cb1a532fc5de25c2fbe5a13de3df869270eeac506397e8326245d1"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "d6b96784a03846e8f14e9215c6c15186ccbb935ae29a69be3b6d16ee1af6c2fe"
 metafile = true
 
 [[files]]
@@ -63,6 +78,16 @@ hash = "f83e64c5751b7cbf0ce7c29fad9e2245df1142b382998531417ebfbaae2d7d45"
 metafile = true
 
 [[files]]
+file = "mods/lithium.pw.toml"
+hash = "dfee2e53707055203782d6fdd8bbc7dbcd4cf76b3bae0b4537fcb43838f6a6aa"
+metafile = true
+
+[[files]]
 file = "mods/mezz_config.pw.toml"
 hash = "003ad686472a7e3188dccbf6d78c496383ab21f5842fa7cfa2d8572dac5bc84c"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "add3cf8699e8267e5d30f28c0e83ceb1d9db6a4ef1e04acac2a157feaf8f091b"
 metafile = true

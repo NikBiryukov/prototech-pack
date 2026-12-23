@@ -1,0 +1,8 @@
+name = "controlling"
+filename = "Controlling-neoforge-1.21.1-19.0.7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar"
+hash-format = "sha256"
+hash = "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef"

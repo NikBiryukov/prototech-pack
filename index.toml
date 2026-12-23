@@ -2,15 +2,19 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "bca502934b53e261816d489753f54335779b57be14bf568cb20ffe06c8a1633c"
+hash = "1393b3b519e0abcb45049b0f8206e9598879b2378a5e53669e4e436a5c7bc485"
 
 [[files]]
 file = "mods/prototech-materials.jar"
-hash = "6f4fd3c76d272f31e0b7cff39555198b06090a90fbef0e8de642d6ba14747b75"
+hash = "2a1c2c0744005ce3cc66404b40e9839ae7afcaf1e742bd4c3313a7f9a68cfec0"
+
+[[files]]
+file = "mods/prototech-android.jar"
+hash = "424e0c40c1078f1637ab0fb59b10327a37b1b78da6adf8f8a0132ffd04df7d8d"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "e4ef0771ecdcdedc625fc98c02596ce939c46fc8d29a8fed695343d339c6f67a"
+hash = "e7a3027fc0a4c55f35f7da67a0fc82ff0566429d5351ec895385b265301aee0b"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"

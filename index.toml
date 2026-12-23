@@ -1,0 +1,40 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/thematrix.jar"
+hash = "0cc3dd41cb24a5583118a4367aee09e853223a3ecc6c56408018b36478eef257"
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "a9cf5a6e1c1311a2f2cfb104e8c1e4677c0b8e7a390adc94cce3fc2c1f945df3"
+metafile = true
+
+[[files]]
+file = "mods/architectury.pw.toml"
+hash = "987f79ffe4cb1a532fc5de25c2fbe5a13de3df869270eeac506397e8326245d1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "1454bff0bff9e7ba137ab2d4b6d2f8f3c9c121f8e7ade17c43efd107c1a98c4a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "ac9c9555cd94698ba94dda142b29d5ef5ee03a8963b7a8e541085cfe3d98584e"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "50c066f6d7d458319b13e9625efea7bbf186f169c7faef5049f61590ddaf90a2"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "f83e64c5751b7cbf0ce7c29fad9e2245df1142b382998531417ebfbaae2d7d45"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config.pw.toml"
+hash = "003ad686472a7e3188dccbf6d78c496383ab21f5842fa7cfa2d8572dac5bc84c"
+metafile = true

@@ -1,0 +1,8 @@
+name = "jade"
+filename = "Jade-1.21.1-NeoForge-15.11.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar"
+hash-format = "sha256"
+hash = "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984"

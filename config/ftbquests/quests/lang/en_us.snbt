@@ -1,6 +1,6 @@
 {
   file.0000000000000001.title: "ProtoTech"
-  chapter.5074010000000001.title: "First Split"
+  chapter.5074010000000001.title: "Getting Started"
   task.5074010000000203.title: "Split protomatter"
   quest.5074010000000101.title: "Protomatter"
   quest.5074010000000101.quest_subtitle: "Collect 8 units"
@@ -52,7 +52,7 @@
     ""
     "Take the table into your inventory. Place it and right-click to open the 3×3 grid."
     ""
-    "You can leave the hammer for later if you have enough room."
+    "Build a hand press next. If you need more space, follow the lower branch to the hammer."
   ]
   quest.5074010000000107.title: "Second Compression"
   quest.5074010000000107.quest_subtitle: "Optional  ·  Make a superdense block"
@@ -69,5 +69,38 @@
     "Fill the top row with three superdense blocks. Place one compacted block in the middle slot of each remaining row."
     ""
     "Take the hammer into your inventory. Check the outline before you right-click a wall to open a 3×3×3 space. The hammer works once."
+  ]
+  task.5074020000000202.title: "Start the hand press"
+  quest.5074020000000101.title: "Hand Press"
+  quest.5074020000000101.quest_subtitle: "Build it at the assembly table"
+  quest.5074020000000101.quest_desc: [
+    "Set aside five pieces of light matter and five of dark matter. Four pairs go into the press. The last pair gives you enough for both parts."
+    "{image:prototech_quests:textures/press/craft.png width:120 height:68 align:center}"
+    "Fill the top row with dark matter and place the last dark piece at the bottom centre. Leave the middle empty. Fill the other slots with light matter."
+    ""
+    "Starting with nothing? Collect 14 protomatter. Compact four into one block and drop it onto the other ten in a single pile."
+  ]
+  quest.5074020000000102.title: "First Stroke"
+  quest.5074020000000102.quest_subtitle: "Use the handle on the right"
+  quest.5074020000000102.quest_desc: [
+    "Place the press and face it. Right-click the flat base with one piece of light or dark matter."
+    "{image:prototech_quests:textures/press/lever.png width:120 height:68 align:center}"
+    "Right-click the purple handle on the right. Wait for the plate to rise, then right-click the base to collect your part. Your hand can stay full."
+    ""
+    "This task counts the first pull of the handle. Make the two parts in either order."
+  ]
+  quest.5074020000000103.title: "Conductor"
+  quest.5074020000000103.quest_subtitle: "Press one piece of light matter"
+  quest.5074020000000103.quest_desc: [
+    "If your first stroke used light matter, collect the conductor from the base. Otherwise, load one light piece and pull the handle."
+    "{image:prototech_quests:textures/press/conductor.png width:120 height:68 align:center}"
+    "When Jade shows that the part is ready, right-click the base to take it. A free inventory slot is enough."
+  ]
+  quest.5074020000000104.title: "Dense Plate"
+  quest.5074020000000104.quest_subtitle: "Press one piece of dark matter"
+  quest.5074020000000104.quest_desc: [
+    "One piece of dark matter makes a dense plate. If the plate is already on the press, just take it."
+    "{image:prototech_quests:textures/press/plate.png width:120 height:68 align:center}"
+    "Loaded the wrong piece? Right-click the base again before pulling the handle. You can put the other material in immediately."
   ]
 }

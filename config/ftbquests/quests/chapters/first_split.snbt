@@ -9,55 +9,120 @@
     {
       id: "5074010000000300"
       image: "prototech_quests:textures/first/sector.png"
-      x: 0.0d
-      y: 0.0d
-      width: 14.0d
-      height: 7.0d
+      x: -2.620d
+      y: -0.260d
+      width: 10.7800d
+      height: 5.3900d
       position_locked: true
       order: 0
     }
     {
-      id: "5074010000000301"
-      image: "prototech_quests:textures/first/paths.png"
-      x: 0.0d
-      y: 0.0d
-      width: 14.0d
-      height: 7.0d
+      id: "5074020000000300"
+      image: "prototech_quests:textures/start/bench.png"
+      x: 4.290d
+      y: -0.260d
+      width: 4.9700d
+      height: 4.9700d
       position_locked: true
       order: 1
     }
     {
-      id: "5074010000000302"
-      image: "prototech_quests:textures/first/break.png"
-      x: 0.0d
-      y: 0.0d
-      width: 14.0d
-      height: 7.0d
+      id: "5074010000000301"
+      image: "prototech_quests:textures/start/map.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
       position_locked: true
       order: 2
+    }
+    {
+      id: "5074010000000302"
+      image: "prototech_quests:textures/start/split.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
+      position_locked: true
+      order: 3
       dependency: "5074010000000103"
     }
     {
       id: "5074010000000303"
-      image: "prototech_quests:textures/first/workshop.png"
-      x: 0.0d
-      y: 0.0d
-      width: 14.0d
-      height: 7.0d
+      image: "prototech_quests:textures/start/table.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
       position_locked: true
-      order: 3
+      order: 4
       dependency: "5074010000000106"
     }
     {
       id: "5074010000000304"
-      image: "prototech_quests:textures/first/finish.png"
-      x: 0.0d
-      y: 0.0d
-      width: 14.0d
-      height: 7.0d
+      image: "prototech_quests:textures/start/hammer.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
       position_locked: true
-      order: 4
+      order: 5
       dependency: "5074010000000108"
+    }
+    {
+      id: "5074020000000305"
+      image: "prototech_quests:textures/start/to_lever.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
+      position_locked: true
+      order: 6
+      dependency: "5074020000000101"
+    }
+    {
+      id: "5074020000000302"
+      image: "prototech_quests:textures/start/stroke.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
+      position_locked: true
+      order: 7
+      dependency: "5074020000000102"
+    }
+    {
+      id: "5074020000000303"
+      image: "prototech_quests:textures/start/conductor.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
+      position_locked: true
+      order: 8
+      dependency: "5074020000000103"
+    }
+    {
+      id: "5074020000000304"
+      image: "prototech_quests:textures/start/plate.png"
+      x: 0.000d
+      y: 0.000d
+      width: 18.2000d
+      height: 9.1000d
+      position_locked: true
+      order: 9
+      dependency: "5074020000000104"
+    }
+    {
+      id: "5074020000000301"
+      image: "prototech_quests:textures/start/built.png"
+      x: 4.290d
+      y: -0.260d
+      width: 4.9700d
+      height: 4.9700d
+      position_locked: true
+      order: 10
+      dependency: "5074020000000101"
     }
   ]
   order_index: 0
@@ -65,9 +130,9 @@
   quests: [
     {
       id: "5074010000000101"
-      x: -5.22d
-      y: 0.0d
-      size: 1.3d
+      x: -6.90d
+      y: -0.26d
+      size: 1.15d
       shape: "octagon"
       icon: { id: "thematrix:primal_matter" }
       tasks: [{
@@ -79,9 +144,9 @@
     }
     {
       id: "5074010000000102"
-      x: -3.78d
-      y: 0.0d
-      size: 1.14d
+      x: -5.58d
+      y: -0.26d
+      size: 1.02d
       shape: "octagon"
       dependencies: ["5074010000000101"]
       icon: { id: "prototech_materials:compacted_protomatter" }
@@ -93,9 +158,9 @@
     }
     {
       id: "5074010000000103"
-      x: -2.27d
-      y: 0.0d
-      size: 1.46d
+      x: -4.25d
+      y: -0.26d
+      size: 1.21d
       shape: "diamond"
       dependencies: ["5074010000000102"]
       tasks: [{
@@ -107,9 +172,9 @@
     }
     {
       id: "5074010000000104"
-      x: 0.28d
-      y: -1.85d
-      size: 1.2d
+      x: -2.58d
+      y: -1.92d
+      size: 1.14d
       shape: "octagon"
       dependencies: ["5074010000000103"]
       icon: { id: "prototech_materials:light_matter" }
@@ -122,9 +187,9 @@
     }
     {
       id: "5074010000000105"
-      x: 0.28d
-      y: 1.85d
-      size: 1.2d
+      x: -2.58d
+      y: 1.40d
+      size: 1.14d
       shape: "octagon"
       dependencies: ["5074010000000103"]
       icon: { id: "prototech_materials:dark_matter" }
@@ -137,9 +202,9 @@
     }
     {
       id: "5074010000000106"
-      x: 2.52d
-      y: 0.0d
-      size: 1.55d
+      x: -0.81d
+      y: -0.26d
+      size: 1.36d
       shape: "octagon"
       dependencies: ["5074010000000104", "5074010000000105"]
       icon: { id: "prototech_materials:assembly_table" }
@@ -151,9 +216,9 @@
     }
     {
       id: "5074010000000107"
-      x: 4.0d
-      y: -0.88d
-      size: 1.01d
+      x: -0.35d
+      y: 2.10d
+      size: 1.00d
       shape: "hexagon"
       dependencies: ["5074010000000106"]
       optional: true
@@ -166,9 +231,9 @@
     }
     {
       id: "5074010000000108"
-      x: 5.31d
-      y: 0.32d
-      size: 1.25d
+      x: 1.49d
+      y: 2.10d
+      size: 1.11d
       shape: "hexagon"
       dependencies: ["5074010000000107"]
       optional: true
@@ -177,6 +242,62 @@
         id: "5074010000000208"
         type: "item"
         item: { count: 1, id: "thematrix:primitive_matter_hammer" }
+      }]
+    }
+    {
+      id: "5074020000000101"
+      x: 0.82d
+      y: -0.26d
+      size: 1.31d
+      shape: "octagon"
+      dependencies: ["5074010000000106"]
+      icon: { id: "prototech_machines:hand_press" }
+      tasks: [{
+        id: "5074020000000201"
+        type: "item"
+        item: { count: 1, id: "prototech_machines:hand_press" }
+      }]
+    }
+    {
+      id: "5074020000000102"
+      x: 2.18d
+      y: -0.26d
+      size: 1.17d
+      shape: "diamond"
+      dependencies: ["5074020000000101"]
+      tasks: [{
+        id: "5074020000000202"
+        type: "advancement"
+        advancement: "prototech_machines:pressing"
+        criterion: ""
+      }]
+    }
+    {
+      id: "5074020000000103"
+      x: 6.73d
+      y: -1.58d
+      size: 1.22d
+      shape: "octagon"
+      dependencies: ["5074020000000102"]
+      icon: { id: "prototech_materials:conductor" }
+      tasks: [{
+        id: "5074020000000203"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:conductor" }
+      }]
+    }
+    {
+      id: "5074020000000104"
+      x: 6.73d
+      y: 1.06d
+      size: 1.22d
+      shape: "octagon"
+      dependencies: ["5074020000000102"]
+      icon: { id: "prototech_materials:dense_plate" }
+      tasks: [{
+        id: "5074020000000204"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:dense_plate" }
       }]
     }
   ]

@@ -22,7 +22,7 @@ hash = "ff5474a8912f11d235240a131e78638f4ed865a61d89e108c611a6ff5ab55f81"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "19f820ca5b5251543be6a9f5cb0b79272c32cc7b364623894d7435b16e7ff7c4"
+hash = "946c565d3a2f7064a24dfbcccfadecab41f0196def2ffabc7bcbd2465eb74830"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -34,15 +34,15 @@ hash = "41ad6e627ce7a30615d0f10704a75803606451799f397ba439c54700c843e60f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_split.snbt"
-hash = "3d70eb8e6fe8b73ac766cd7494116eb61263de6e7e0bf7d2f492060735c0245f"
+hash = "9c740667d5404ccd4d62125cfa694e770fec9be343938b79e0e197bba5214c6b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cfae6aa355e0469de8eea3cb0637c2db36843daccef921d9adaed5447939f46e"
+hash = "234b585bbb40a3988d362e8a0c5e97fa4c97da1014627b97ee827d71c785fddb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "f1a72985745f64a379d9ea2e678479e88b3637e06199e7b50a21039fd00dc549"
+hash = "1efad6251ea585009e6eb81199d966d3b502b19856dddd56d3d5cb5d1f4b11cc"
 
 [[files]]
 file = "mods/controlling.pw.toml"

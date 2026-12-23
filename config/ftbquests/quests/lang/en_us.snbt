@@ -1,0 +1,73 @@
+{
+  file.0000000000000001.title: "ProtoTech"
+  chapter.5074010000000001.title: "First Split"
+  task.5074010000000203.title: "Split protomatter"
+  quest.5074010000000101.title: "Protomatter"
+  quest.5074010000000101.quest_subtitle: "Collect 8 units"
+  quest.5074010000000101.quest_desc: [
+    "Face a wall in your sector with an empty hand. Hold the attack button until the ring fills."
+    "Protomatter goes into your inventory. The wall stays intact."
+    ""
+    "Gather eight units. Use four for the falling block and save four for the impact."
+  ]
+  quest.5074010000000102.title: "Compaction"
+  quest.5074010000000102.quest_subtitle: "Make one falling block"
+  quest.5074010000000102.quest_desc: [
+    "Open your inventory. Put one unit of protomatter in each slot of the 2×2 grid and take one block."
+    "{image:prototech_quests:textures/first/guide2.png width:120 height:68 align:center}"
+    "Keep four units loose. You are about to drop the block on them."
+  ]
+  quest.5074010000000103.title: "First Split"
+  quest.5074010000000103.quest_subtitle: "Drop a block on your own pile"
+  quest.5074010000000103.quest_desc: [
+    "1. Drop four units of protomatter together next to a wall. Step back so you do not pick them up."
+    ""
+    "2. Place the compacted block against the wall directly above the pile. Leave an air gap below it."
+    "{image:prototech_quests:textures/first/guide3.png width:120 height:68 align:center}"
+    "3. Pick up both products and any leftover raw material. The block vanishes on a successful hit."
+    ""
+    "Height does not affect the yield. If the block just lands, check the position of the pile."
+  ]
+  quest.5074010000000104.title: "Light Matter"
+  quest.5074010000000104.quest_subtitle: "Pick up two light pieces"
+  quest.5074010000000104.quest_desc: [
+    "Every unit that splits yields one light piece and one dark piece. Four units under the block yield two to four pairs."
+    ""
+    "For the table, place the light pieces in the top left and bottom right slots of the 2×2 grid."
+  ]
+  quest.5074010000000105.title: "Dark Matter"
+  quest.5074010000000105.quest_subtitle: "Pick up two dark pieces"
+  quest.5074010000000105.quest_desc: [
+    "Use the other diagonal for the two dark pieces. Keep both for your table."
+    ""
+    "Short a pair? Drop another compacted block. Each fall can process up to 64 units. Save any leftovers for the next attempt."
+  ]
+  quest.5074010000000106.title: "Assembly Table"
+  quest.5074010000000106.quest_subtitle: "Craft the table in your inventory"
+  quest.5074010000000106.quest_desc: [
+    "Make a checkerboard in the 2×2 grid."
+    "{image:prototech_quests:textures/first/guide6.png width:120 height:68 align:center}"
+    "Top row — light, dark."
+    "Bottom row — dark, light."
+    ""
+    "Take the table into your inventory. Place it and right-click to open the 3×3 grid."
+    ""
+    "You can leave the hammer for later if you have enough room."
+  ]
+  quest.5074010000000107.title: "Second Compression"
+  quest.5074010000000107.quest_subtitle: "Optional  ·  Make a superdense block"
+  quest.5074010000000107.quest_desc: [
+    "Arrange four compacted blocks in a 2×2 square. One superdense block holds 16 units of protomatter."
+    "{image:prototech_quests:textures/first/guide7.png width:120 height:68 align:center}"
+    "The hammer costs 56 units. Craft 14 compacted blocks. Set two aside for the handle and turn the other twelve into three superdense blocks."
+  ]
+  quest.5074010000000108.title: "First Hammer"
+  quest.5074010000000108.quest_subtitle: "Optional  ·  Craft a hammer"
+  quest.5074010000000108.quest_desc: [
+    "Open your assembly table and make a T shape."
+    "{image:prototech_quests:textures/first/guide8.png width:120 height:68 align:center}"
+    "Fill the top row with three superdense blocks. Place one compacted block in the middle slot of each remaining row."
+    ""
+    "Take the hammer into your inventory. Check the outline before you right-click a wall to open a 3×3×3 space. The hammer works once."
+  ]
+}

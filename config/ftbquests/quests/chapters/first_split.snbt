@@ -1,0 +1,183 @@
+{
+  default_hide_dependency_lines: true
+  default_quest_shape: "octagon"
+  filename: "first_split"
+  group: ""
+  icon: { id: "thematrix:primal_matter" }
+  id: "5074010000000001"
+  images: [
+    {
+      id: "5074010000000300"
+      image: "prototech_quests:textures/first/sector.png"
+      x: 0.0d
+      y: 0.0d
+      width: 14.0d
+      height: 7.0d
+      position_locked: true
+      order: 0
+    }
+    {
+      id: "5074010000000301"
+      image: "prototech_quests:textures/first/paths.png"
+      x: 0.0d
+      y: 0.0d
+      width: 14.0d
+      height: 7.0d
+      position_locked: true
+      order: 1
+    }
+    {
+      id: "5074010000000302"
+      image: "prototech_quests:textures/first/break.png"
+      x: 0.0d
+      y: 0.0d
+      width: 14.0d
+      height: 7.0d
+      position_locked: true
+      order: 2
+      dependency: "5074010000000103"
+    }
+    {
+      id: "5074010000000303"
+      image: "prototech_quests:textures/first/workshop.png"
+      x: 0.0d
+      y: 0.0d
+      width: 14.0d
+      height: 7.0d
+      position_locked: true
+      order: 3
+      dependency: "5074010000000106"
+    }
+    {
+      id: "5074010000000304"
+      image: "prototech_quests:textures/first/finish.png"
+      x: 0.0d
+      y: 0.0d
+      width: 14.0d
+      height: 7.0d
+      position_locked: true
+      order: 4
+      dependency: "5074010000000108"
+    }
+  ]
+  order_index: 0
+  quest_links: [ ]
+  quests: [
+    {
+      id: "5074010000000101"
+      x: -5.22d
+      y: 0.0d
+      size: 1.3d
+      shape: "octagon"
+      icon: { id: "thematrix:primal_matter" }
+      tasks: [{
+        id: "5074010000000201"
+        type: "item"
+        item: { count: 1, id: "thematrix:primal_matter" }
+        count: 8L
+      }]
+    }
+    {
+      id: "5074010000000102"
+      x: -3.78d
+      y: 0.0d
+      size: 1.14d
+      shape: "octagon"
+      dependencies: ["5074010000000101"]
+      icon: { id: "prototech_materials:compacted_protomatter" }
+      tasks: [{
+        id: "5074010000000202"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:compacted_protomatter" }
+      }]
+    }
+    {
+      id: "5074010000000103"
+      x: -2.27d
+      y: 0.0d
+      size: 1.46d
+      shape: "diamond"
+      dependencies: ["5074010000000102"]
+      tasks: [{
+        id: "5074010000000203"
+        type: "advancement"
+        advancement: "prototech_materials:separation"
+        criterion: ""
+      }]
+    }
+    {
+      id: "5074010000000104"
+      x: 0.28d
+      y: -1.85d
+      size: 1.2d
+      shape: "octagon"
+      dependencies: ["5074010000000103"]
+      icon: { id: "prototech_materials:light_matter" }
+      tasks: [{
+        id: "5074010000000204"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:light_matter" }
+        count: 2L
+      }]
+    }
+    {
+      id: "5074010000000105"
+      x: 0.28d
+      y: 1.85d
+      size: 1.2d
+      shape: "octagon"
+      dependencies: ["5074010000000103"]
+      icon: { id: "prototech_materials:dark_matter" }
+      tasks: [{
+        id: "5074010000000205"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:dark_matter" }
+        count: 2L
+      }]
+    }
+    {
+      id: "5074010000000106"
+      x: 2.52d
+      y: 0.0d
+      size: 1.55d
+      shape: "octagon"
+      dependencies: ["5074010000000104", "5074010000000105"]
+      icon: { id: "prototech_materials:assembly_table" }
+      tasks: [{
+        id: "5074010000000206"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:assembly_table" }
+      }]
+    }
+    {
+      id: "5074010000000107"
+      x: 4.0d
+      y: -0.88d
+      size: 1.01d
+      shape: "hexagon"
+      dependencies: ["5074010000000106"]
+      optional: true
+      icon: { id: "prototech_materials:superdense_protomatter" }
+      tasks: [{
+        id: "5074010000000207"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:superdense_protomatter" }
+      }]
+    }
+    {
+      id: "5074010000000108"
+      x: 5.31d
+      y: 0.32d
+      size: 1.25d
+      shape: "hexagon"
+      dependencies: ["5074010000000107"]
+      optional: true
+      icon: { id: "thematrix:primitive_matter_hammer" }
+      tasks: [{
+        id: "5074010000000208"
+        type: "item"
+        item: { count: 1, id: "thematrix:primitive_matter_hammer" }
+      }]
+    }
+  ]
+}

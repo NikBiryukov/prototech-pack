@@ -2,11 +2,35 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "16500add61fa84c720d7399acf3f1bc998cfc3a7a1b0718c2f1f835336b5cb40"
+hash = "ffe1a23fadb9cbd5359dbcb6f0828b2909656ff3b84cece47c42730cf8e0a170"
 
 [[files]]
 file = "mods/prototech-materials.jar"
-hash = "4b268901ddaee2254aee3f2d7625179673b0e22b9d92a31f62ba50d9c49ae269"
+hash = "0174afb5c5cac8115c0f1104e1cfbdb26ecf49716155057ad9dd567d7f711eac"
+
+[[files]]
+file = "mods/prototech-quests.jar"
+hash = "5489494d6995da0e55c49c3dcdbad9f00cb603c25f77a688a23e4fa8fafe3bd4"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "41ad6e627ce7a30615d0f10704a75803606451799f397ba439c54700c843e60f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/first_split.snbt"
+hash = "3d70eb8e6fe8b73ac766cd7494116eb61263de6e7e0bf7d2f492060735c0245f"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "cfae6aa355e0469de8eea3cb0637c2db36843daccef921d9adaed5447939f46e"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "f1a72985745f64a379d9ea2e678479e88b3637e06199e7b50a21039fd00dc549"
 
 [[files]]
 file = "mods/jade.pw.toml"

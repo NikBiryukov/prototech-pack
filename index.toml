@@ -2,31 +2,31 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "65869845ed2dcf5ab646fcbd1b99821c2272a620a28147bf1037d06a972278da"
+hash = "a173b531064a60ca86ce93e3d35f3d94bf804e63eccf3478a0a8a12b25f388fd"
 
 [[files]]
 file = "mods/prototech-materials.jar"
-hash = "2d34d79336cc0598074aa88c6bc5bbc4c84bf8332fa1abde04a5e78261a66b70"
+hash = "8367a73b12423fe18b2d28d779a48bf88c3a3dcc8ba56555df2663459e51b17f"
 
 [[files]]
 file = "mods/prototech-machines.jar"
-hash = "312dcef88bfd6f40cfb9e8077dc8390f81f66c3d4559124df44fab497b8f15fa"
+hash = "1b097a0857663836cca54f5f32f761c1bf7194a6db9cffd262ce5911e20410a6"
 
 [[files]]
 file = "mods/prototech-logistics.jar"
-hash = "01e17ab3657c023b040297638909ecf072809d83251f9237d2ed0766103ecd07"
+hash = "94d8a30fbe68e3d9732650f45960d73c59eafd5483d1a458028d7d4e6e0b0069"
 
 [[files]]
 file = "mods/prototech-android.jar"
-hash = "03bbde934b45f108d46e2756c0c4ae5f7ca5e5cc43050c7dd21aec347a36b917"
+hash = "1da0ada117d23d866638927777d6c5ac17ad8014df27ab9e515e43c79a35f446"
 
 [[files]]
 file = "mods/prototech-ui.jar"
-hash = "321058d31f8c446264c7852d65aadb2b63e221ef8c427e1cfa6f926ad87ab34e"
+hash = "711fe9b730180de0da5a50b1cbbdd8afb2d89a18e85c93abd5aa6a2bc0682b9a"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "4eddfc81459d66655c84035e7d79de7be71e9104b486cb43bdb9d4172c81760d"
+hash = "c54990d91a14dea53ee1704eb488e983fab69a2978dae381e72d5b0a0f8bbbdf"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -38,7 +38,7 @@ hash = "41ad6e627ce7a30615d0f10704a75803606451799f397ba439c54700c843e60f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_line.snbt"
-hash = "db28d28ae99816ff1c06fd205f0d2f4c9c5ead8507c928f63342a72cbdd861ec"
+hash = "a17960ba9a66b587247226de07ca81b8c4dbedfaa9a019fabbd476347fdacb2e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_split.snbt"
@@ -46,11 +46,15 @@ hash = "9c740667d5404ccd4d62125cfa694e770fec9be343938b79e0e197bba5214c6b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6e486adcc4aa41aae809926f864106ed365a125d6385ea444867674467b8e9ec"
+hash = "a3b093930167c6a6a64908dc2a170176244d2b40b3050602fc2399e021175c00"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "a9b2233532b389b5927ae765c449bdb1469dcb886762b16c3064d190db58498d"
+hash = "bf6c80d73ddbce8f80ecd6964181b993153cb712ab68edfc1f20de4e94a5c986"
+
+[[files]]
+file = "config/betterzoom-client.toml"
+hash = "2d12bd80dfbfd823ea1e07219a4308cee05cfd460ec98ae69bfb76da7597e8e4"
 
 [[files]]
 file = "mods/controlling.pw.toml"
@@ -63,6 +67,11 @@ hash = "a9cf5a6e1c1311a2f2cfb104e8c1e4677c0b8e7a390adc94cce3fc2c1f945df3"
 metafile = true
 
 [[files]]
+file = "mods/mousetweaks.pw.toml"
+hash = "654cc356a499340ed6275089f4cc521b7bced7c78b7fb9594a9c3cf82090c205"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "720252608f666a4f2b07a35d11f21f383f6e1e617ce98bceebaa107baa775e99"
 metafile = true
@@ -70,6 +79,31 @@ metafile = true
 [[files]]
 file = "mods/architectury.pw.toml"
 hash = "987f79ffe4cb1a532fc5de25c2fbe5a13de3df869270eeac506397e8326245d1"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "52c429124f83ec58d51309ce84841a809703b59226ccbddb45cb45e68c1e8238"
+metafile = true
+
+[[files]]
+file = "mods/betterzoom.pw.toml"
+hash = "bee843287d16d3d50cae60bd69ac65fa383e37a05d7c7ac52438b1b06897559c"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "edafae83ac25a356e9d202c4de61007d20aa555234c5f5299eee3b46a5721e5a"
+metafile = true
+
+[[files]]
+file = "mods/cloth.pw.toml"
+hash = "a82e5e04471e0d81b66b745cd8f4320ec9f58ceb375454652add6c353d264db8"
+metafile = true
+
+[[files]]
+file = "mods/craftingtweaks.pw.toml"
+hash = "6b7a543290ecec3161ca3dc5a6d63b6e7d5ca4e0a7ce73f1eac281c66fdffa0b"
 metafile = true
 
 [[files]]

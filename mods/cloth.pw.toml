@@ -1,0 +1,8 @@
+name = "cloth"
+filename = "cloth-config-15.0.166-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar"
+hash-format = "sha256"
+hash = "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f"

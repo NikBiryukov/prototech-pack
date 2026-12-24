@@ -9,6 +9,8 @@
     "Protomatter goes into your inventory. The wall stays intact."
     ""
     "Gather eight units. Use four for the falling block and save four for the impact."
+    ""
+    "Protomatter charges you too: a right-click with it in hand gives back 10 points of charge. The lilac bar above the hotbar runs down slowly, faster when you sprint. At zero you only slow down."
   ]
   quest.5074010000000102.title: "Compaction"
   quest.5074010000000102.quest_subtitle: "Make one falling block"
@@ -69,6 +71,8 @@
     "Fill the top row with three superdense blocks. Place one compacted block in the middle slot of each remaining row."
     ""
     "Take the hammer into your inventory. Check the outline before you right-click a wall to open a 3×3×3 space. The hammer works once."
+    ""
+    "A hit on the floor opens a pit three blocks deep. Climb out by stacking compacted blocks under yourself."
   ]
   task.5074020000000202.title: "Start the hand press"
   quest.5074020000000101.title: "Hand Press"
@@ -128,16 +132,16 @@
   quest.5074030000000103.quest_desc: [
     "Put three conductors into the middle row. Add a dense plate above the centre and one below it. You get six cables."
     "{image:prototech_quests:textures/line/cable.png width:120 height:68 align:center}"
-    "One cable line carries up to 20 FE per tick. That is enough for ten extractors."
+    "One cable line carries up to 20 FE per tick. That is enough for ten extractors. One burner feeds five: use two burners for ten."
   ]
   quest.5074030000000104.title: "Start-up"
   quest.5074030000000104.quest_subtitle: "Get the first unit from the extractor"
   quest.5074030000000104.quest_desc: [
-    "Hang the extractor on a vertical wall of your sector. Its back will face the wall."
+    "Hang the extractor on a vertical wall of your sector, one block above the floor: the cable comes to it from below. Its back will face the wall."
     "{image:prototech_quests:textures/line/power.png width:120 height:68 align:center}"
     "Put a cable under the extractor. Lead it to the back of the burner, to the copper socket. The firebox of the burner looks the other way."
     ""
-    "Put one protomatter into the burner. In four seconds the extractor will produce the first unit. The Jade tooltip shows the progress and what is inside."
+    "Put one protomatter into the burner. In four seconds the extractor will produce the first unit. The Jade tooltip shows the progress and what is inside. Take the product with an empty hand: right-click the extractor."
   ]
   quest.5074030000000105.title: "Item Pipe"
   quest.5074030000000105.quest_subtitle: "Make at least three pipes"
@@ -154,13 +158,13 @@
     "The pipe brings to the chest everything the burner does not need."
   ]
   quest.5074030000000107.title: "The Line Feeds Itself"
-  quest.5074030000000107.quest_subtitle: "Collect 64 protomatter from the chest"
+  quest.5074030000000107.quest_subtitle: "Take 16 protomatter out of the chest"
   quest.5074030000000107.quest_desc: [
     "Put a pipe in front of the extractor and lead it over the burner. Its arm drops into the mouth by itself. Then bring the pipe to the chest."
     "{image:prototech_quests:textures/line/line.png width:120 height:68 align:center}"
-    "The pipe keeps a stock of two units in the burner. The rest goes to the chest. No more mining by hand."
+    "The pipe keeps a stock of two units in the burner. The rest goes to the chest. The line works without you; four extractors on one pipe already beat mining by hand."
     ""
-    "The chest stays empty for the first half a minute: the burner fills its buffer first. Then the line gives about nine units a minute. Take 64 out of the chest."
+    "The chest stays empty for the first minute: the burner fills its buffer first. Then the line gives about nine units a minute. Take 16 out of the chest."
   ]
   quest.5074030000000108.title: "Matter Multitool"
   quest.5074030000000108.quest_subtitle: "Optional: a tool for rebuilding"
@@ -174,7 +178,9 @@
   quest.5074030000000109.quest_desc: [
     "Two dense plates in the corners of the top row. Two conductors under them in the centre, one above the other."
     "{image:prototech_quests:textures/line/wrench.png width:120 height:68 align:center}"
-    "A right-click with the wrench on a side of a pipe or a cable shuts it: the line does not join its neighbour. Two lines can run side by side without merging. Another click opens the side."
+    "A right-click with the wrench on a side of a pipe or a cable shuts it: the line does not join its neighbour. Two lines can run side by side without merging. A shut side shows a cap; click the cap to open it."
+    ""
+    "A right-click on a burner or a press turns it a quarter: no need to break a machine to turn its socket."
     ""
     "Sneak + right-click takes a pipe, a cable or a machine straight into the inventory."
   ]

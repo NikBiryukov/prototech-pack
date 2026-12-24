@@ -108,7 +108,7 @@
         id: "5074030000000207"
         type: "item"
         item: { count: 1, id: "thematrix:primal_matter" }
-        count: 64L
+        count: 16L
       }]
     }
     {

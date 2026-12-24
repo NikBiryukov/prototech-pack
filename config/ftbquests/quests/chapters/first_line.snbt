@@ -111,5 +111,35 @@
         count: 64L
       }]
     }
+    {
+      id: "5074030000000108"
+      x: -4.50d
+      y: -2.30d
+      size: 1.00d
+      shape: "octagon"
+      optional: true
+      dependencies: ["5074020000000103", "5074020000000104"]
+      icon: { id: "prototech_materials:matter_multitool" }
+      tasks: [{
+        id: "5074030000000208"
+        type: "item"
+        item: { count: 1, id: "prototech_materials:matter_multitool" }
+      }]
+    }
+    {
+      id: "5074030000000109"
+      x: 1.80d
+      y: -3.00d
+      size: 1.00d
+      shape: "octagon"
+      optional: true
+      dependencies: ["5074030000000105"]
+      icon: { id: "prototech_logistics:wrench" }
+      tasks: [{
+        id: "5074030000000209"
+        type: "item"
+        item: { count: 1, id: "prototech_logistics:wrench" }
+      }]
+    }
   ]
 }

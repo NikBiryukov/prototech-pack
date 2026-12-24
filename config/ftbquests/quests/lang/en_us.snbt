@@ -160,6 +160,22 @@
     "{image:prototech_quests:textures/line/line.png width:120 height:68 align:center}"
     "The pipe keeps a stock of two units in the burner. The rest goes to the chest. No more mining by hand."
     ""
-    "The chest stays empty for the first minutes: the burner fills its buffer first. Then the line gives about nine units a minute. Take 64 out of the chest."
+    "The chest stays empty for the first half a minute: the burner fills its buffer first. Then the line gives about nine units a minute. Take 64 out of the chest."
+  ]
+  quest.5074030000000108.title: "Matter Multitool"
+  quest.5074030000000108.quest_subtitle: "Optional: a tool for rebuilding"
+  quest.5074030000000108.quest_desc: [
+    "Two dense plates at the ends of the top row, a compacted block between them. Two conductors under the block, one above the other."
+    "{image:prototech_quests:textures/line/multitool.png width:120 height:68 align:center}"
+    "The multitool breaks any placed block in half a second and never wears out. The walls of the sector do not yield to it: the hammer opens them."
+  ]
+  quest.5074030000000109.title: "Wrench"
+  quest.5074030000000109.quest_subtitle: "Optional: setting up pipes and cables"
+  quest.5074030000000109.quest_desc: [
+    "Two dense plates in the corners of the top row. Two conductors under them in the centre, one above the other."
+    "{image:prototech_quests:textures/line/wrench.png width:120 height:68 align:center}"
+    "A right-click with the wrench on a side of a pipe or a cable shuts it: the line does not join its neighbour. Two lines can run side by side without merging. Another click opens the side."
+    ""
+    "Sneak + right-click takes a pipe, a cable or a machine straight into the inventory."
   ]
 }

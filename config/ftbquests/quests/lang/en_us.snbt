@@ -103,4 +103,63 @@
     "{image:prototech_quests:textures/press/plate.png width:120 height:68 align:center}"
     "Loaded the wrong piece? Right-click the base again before pulling the handle. You can put the other material in immediately."
   ]
+  chapter.5074030000000001.title: "First Line"
+  task.5074030000000204.title: "Extract protomatter with the extractor"
+  quest.5074030000000101.title: "Burner"
+  quest.5074030000000101.quest_subtitle: "Build the first source of energy"
+  quest.5074030000000101.quest_desc: [
+    "Press five dense plates and two conductors. Add one compacted block."
+    "{image:prototech_quests:textures/line/burner.png width:120 height:68 align:center}"
+    "Fill the top row with plates. Put conductors at the sides of the second row. The compacted block goes to the bottom centre, with plates on both sides."
+    ""
+    "The burner turns matter into FE energy. One protomatter gives 400 FE. Fuel goes in through the window or by pipe from above. Energy leaves through the copper socket at the back."
+  ]
+  quest.5074030000000102.title: "Extractor"
+  quest.5074030000000102.quest_subtitle: "Build a miner for the wall"
+  quest.5074030000000102.quest_desc: [
+    "You need five plates, two conductors, a compacted block and one light matter."
+    "{image:prototech_quests:textures/line/extractor.png width:120 height:68 align:center}"
+    "Light matter goes to the centre of the top row. The compacted block sits under it, with conductors on both sides. Fill the other cells with plates."
+    ""
+    "The extractor takes protomatter out of the wall by itself. The wall stays whole. One unit costs 160 FE."
+  ]
+  quest.5074030000000103.title: "FE Cable"
+  quest.5074030000000103.quest_subtitle: "Make at least two cables"
+  quest.5074030000000103.quest_desc: [
+    "Put three conductors into the middle row. Add a dense plate above the centre and one below it. You get six cables."
+    "{image:prototech_quests:textures/line/cable.png width:120 height:68 align:center}"
+    "One cable line carries up to 20 FE per tick. That is enough for ten extractors."
+  ]
+  quest.5074030000000104.title: "Start-up"
+  quest.5074030000000104.quest_subtitle: "Get the first unit from the extractor"
+  quest.5074030000000104.quest_desc: [
+    "Hang the extractor on a vertical wall of your sector. Its back will face the wall."
+    "{image:prototech_quests:textures/line/power.png width:120 height:68 align:center}"
+    "Put a cable under the extractor. Lead it to the back of the burner, to the copper socket. The firebox of the burner looks the other way."
+    ""
+    "Put one protomatter into the burner. In four seconds the extractor will produce the first unit. The Jade tooltip shows the progress and what is inside."
+  ]
+  quest.5074030000000105.title: "Item Pipe"
+  quest.5074030000000105.quest_subtitle: "Make at least three pipes"
+  quest.5074030000000105.quest_desc: [
+    "Fill the top and the bottom rows with dense plates. Leave the middle row empty. You get six pipes."
+    "{image:prototech_quests:textures/line/pipe.png width:120 height:68 align:center}"
+    "A pipe pulls nothing by itself. The extractor hands items to it. One line carries one item a second. That is enough for four extractors."
+  ]
+  quest.5074030000000106.title: "Chest"
+  quest.5074030000000106.quest_subtitle: "Build a storage for the surplus"
+  quest.5074030000000106.quest_desc: [
+    "There is no wood in the sector. Lay eight dense plates in a ring and leave the centre empty."
+    "{image:prototech_quests:textures/line/chest.png width:120 height:68 align:center}"
+    "The pipe brings to the chest everything the burner does not need."
+  ]
+  quest.5074030000000107.title: "The Line Feeds Itself"
+  quest.5074030000000107.quest_subtitle: "Collect 64 protomatter from the chest"
+  quest.5074030000000107.quest_desc: [
+    "Put a pipe in front of the extractor and lead it over the burner. Its arm drops into the mouth by itself. Then bring the pipe to the chest."
+    "{image:prototech_quests:textures/line/line.png width:120 height:68 align:center}"
+    "The pipe keeps a stock of two units in the burner. The rest goes to the chest. No more mining by hand."
+    ""
+    "The chest stays empty for the first minutes: the burner fills its buffer first. Then the line gives about nine units a minute. Take 64 out of the chest."
+  ]
 }

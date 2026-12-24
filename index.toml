@@ -2,31 +2,31 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "16134af51e24e146d1dac8b56e49640414eaad9d7e59ffc5a70d9613d59b2824"
+hash = "418b6aed1ceb290c5f0d39a61a2c1e7d6a45e77f92a26a89c4f54df3caaac1a9"
 
 [[files]]
 file = "mods/prototech-materials.jar"
-hash = "ee44dac4898fb6f552b3f76ee697f2eabdf1212c17273220d2ebef188bda7ea9"
+hash = "34b12f24166864e95717609e4728eab4dbf672c5c6dae9bd2dda0790d15791de"
 
 [[files]]
 file = "mods/prototech-machines.jar"
-hash = "d40bbf74d01eddfc22db6bb20f044c009bafda3ba62239539b6f57edc5d42b47"
+hash = "c9c35dfc3f4c4c26a6c4f3f403690c17c889e5d588f94926660cfacaeab16fbd"
 
 [[files]]
 file = "mods/prototech-logistics.jar"
-hash = "e6ffea023eb2af13d9010bc0eb41d87730f20a4a051da4ed5ed53dab49c4f187"
+hash = "22a540207d02b22fd2458f2c707c22f3ab3c7ca22bfe094176a3952e52ed2e0b"
 
 [[files]]
 file = "mods/prototech-android.jar"
-hash = "1f92de58f60273c92a4ac2b57d6ffce9b6d0c01613c7972d6d34450383768065"
+hash = "e2a77f819e93244fda4be3842c908c38b072c640cc12afd7a595e47e31334225"
 
 [[files]]
 file = "mods/prototech-ui.jar"
-hash = "76c6166add3e739ad7a6cb65018009ac87166a270390f16ecbb3f44ae420a8dc"
+hash = "f4aa61c6e2af23f5d2b6d0435ebbbcf056498d5cbe6cb885c3207b7728fa6800"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "4f3f3e5b6714eec69f3af0fac1c3b85364f54438b4b74762258953872f980bf5"
+hash = "bd96f168d3c8ff60afbcbc98e7480c8bfc175b75282c5df4f8c4ae59293b7b9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -37,16 +37,20 @@ file = "config/ftbquests/quests/data.snbt"
 hash = "41ad6e627ce7a30615d0f10704a75803606451799f397ba439c54700c843e60f"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/first_line.snbt"
+hash = "6ab3ff5a83191d3007517b4d7c7cd7e79f4a8a2abb8858489c8bb69c1305eec8"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/first_split.snbt"
 hash = "9c740667d5404ccd4d62125cfa694e770fec9be343938b79e0e197bba5214c6b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "234b585bbb40a3988d362e8a0c5e97fa4c97da1014627b97ee827d71c785fddb"
+hash = "46441958f76f9905a9123c1febed36f63e93a3596745d6698f8776ceb0971f3c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "1efad6251ea585009e6eb81199d966d3b502b19856dddd56d3d5cb5d1f4b11cc"
+hash = "e0fa80c397ebf297be0c226da723f6173ce4d4a4b06368de5819822e28a87cd5"
 
 [[files]]
 file = "mods/controlling.pw.toml"

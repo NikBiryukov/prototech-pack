@@ -1,0 +1,115 @@
+{
+  default_hide_dependency_lines: false
+  default_quest_shape: "octagon"
+  filename: "first_line"
+  group: ""
+  icon: { id: "prototech_machines:extractor" }
+  id: "5074030000000001"
+  images: [ ]
+  order_index: 1
+  quest_links: [ ]
+  quests: [
+    {
+      id: "5074030000000101"
+      x: -4.50d
+      y: 0.00d
+      size: 1.30d
+      shape: "octagon"
+      dependencies: ["5074020000000103", "5074020000000104"]
+      icon: { id: "prototech_machines:burner" }
+      tasks: [{
+        id: "5074030000000201"
+        type: "item"
+        item: { count: 1, id: "prototech_machines:burner" }
+      }]
+    }
+    {
+      id: "5074030000000102"
+      x: -2.40d
+      y: -1.20d
+      size: 1.20d
+      shape: "octagon"
+      dependencies: ["5074030000000101"]
+      icon: { id: "prototech_machines:extractor" }
+      tasks: [{
+        id: "5074030000000202"
+        type: "item"
+        item: { count: 1, id: "prototech_machines:extractor" }
+      }]
+    }
+    {
+      id: "5074030000000103"
+      x: -2.40d
+      y: 1.20d
+      size: 1.10d
+      shape: "octagon"
+      dependencies: ["5074030000000101"]
+      icon: { id: "prototech_logistics:fe_cable" }
+      tasks: [{
+        id: "5074030000000203"
+        type: "item"
+        item: { count: 1, id: "prototech_logistics:fe_cable" }
+        count: 2L
+      }]
+    }
+    {
+      id: "5074030000000104"
+      x: -0.30d
+      y: 0.00d
+      size: 1.30d
+      shape: "diamond"
+      dependencies: ["5074030000000102", "5074030000000103"]
+      icon: { id: "prototech_machines:extractor" }
+      tasks: [{
+        id: "5074030000000204"
+        type: "advancement"
+        advancement: "prototech_machines:extraction"
+        criterion: ""
+      }]
+    }
+    {
+      id: "5074030000000105"
+      x: 1.80d
+      y: -1.20d
+      size: 1.10d
+      shape: "octagon"
+      dependencies: ["5074030000000104"]
+      icon: { id: "prototech_logistics:item_pipe" }
+      tasks: [{
+        id: "5074030000000205"
+        type: "item"
+        item: { count: 1, id: "prototech_logistics:item_pipe" }
+        count: 3L
+      }]
+    }
+    {
+      id: "5074030000000106"
+      x: 1.80d
+      y: 1.20d
+      size: 1.10d
+      shape: "octagon"
+      dependencies: ["5074030000000104"]
+      icon: { id: "minecraft:chest" }
+      tasks: [{
+        id: "5074030000000206"
+        type: "item"
+        item: { count: 1, id: "minecraft:chest" }
+      }]
+    }
+    {
+      id: "5074030000000107"
+      x: 3.90d
+      y: 0.00d
+      size: 1.50d
+      shape: "octagon"
+      dependencies: ["5074030000000105", "5074030000000106"]
+      icon: { id: "thematrix:primal_matter" }
+      tasks: [{
+        id: "5074030000000207"
+        type: "item"
+        item: { count: 1, id: "thematrix:primal_matter" }
+        count: 64L
+      }]
+    }
+  ]
+}

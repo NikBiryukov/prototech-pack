@@ -2,31 +2,31 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "418b6aed1ceb290c5f0d39a61a2c1e7d6a45e77f92a26a89c4f54df3caaac1a9"
+hash = "85a1f25263ace81715fcb748fa29d8f1b95ddc9d4e6a55967c522dfff7683448"
 
 [[files]]
 file = "mods/prototech-materials.jar"
-hash = "34b12f24166864e95717609e4728eab4dbf672c5c6dae9bd2dda0790d15791de"
+hash = "3e40de89fa44dce7ce5cb977a64ab8951e0cadfc46ae8502ded4545a7059efe9"
 
 [[files]]
 file = "mods/prototech-machines.jar"
-hash = "c9c35dfc3f4c4c26a6c4f3f403690c17c889e5d588f94926660cfacaeab16fbd"
+hash = "1bbbc9190a37a8941b23b4494fa3dcf889cd3e1b5f0bf01eca8211e2024ee610"
 
 [[files]]
 file = "mods/prototech-logistics.jar"
-hash = "22a540207d02b22fd2458f2c707c22f3ab3c7ca22bfe094176a3952e52ed2e0b"
+hash = "18e9cfbe41f748792918bc49bc7d7612c6a15a4a84ad0ad7899b73ce6d100c4a"
 
 [[files]]
 file = "mods/prototech-android.jar"
-hash = "e2a77f819e93244fda4be3842c908c38b072c640cc12afd7a595e47e31334225"
+hash = "8a544613166566466af5b3687bc8ef9dcea6643f17acb36f876b3dca1b327c3f"
 
 [[files]]
 file = "mods/prototech-ui.jar"
-hash = "f4aa61c6e2af23f5d2b6d0435ebbbcf056498d5cbe6cb885c3207b7728fa6800"
+hash = "b4cb6a8bc0480cdfb6835af25bb004ade742223f0d8e87cf13fd3f4f79884855"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "bd96f168d3c8ff60afbcbc98e7480c8bfc175b75282c5df4f8c4ae59293b7b9c"
+hash = "20c8794c66f375cefd424defc88f22cfd194a4fd232b2d77ac2bda79f7e62ae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"

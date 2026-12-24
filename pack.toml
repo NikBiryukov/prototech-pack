@@ -1,11 +1,11 @@
 name = "ProtoTech"
-version = "0.0.22"
+version = "0.0.23"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "972c48f71fa3d57a3832a4b8d12bfcffcded42bdd1a7d45da9a36e9cd6880d7a"
+hash = "f2f13367b04b2269e22aefe1d58995372757ecb2ae251809e17cbb164df593e6"
 
 [versions]
 minecraft = "1.21.1"

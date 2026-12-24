@@ -2,35 +2,35 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/thematrix.jar"
-hash = "5cf14819052264b80fb89391eeb1d0edd2cc4ed7da0e41a6d2ff926b6a90743b"
+hash = "f93dfc788b69d0524e25d8aba1506e946962a102dcbc5cca63468b12b9652c1b"
 
 [[files]]
 file = "mods/prototech-materials.jar"
-hash = "dc535161f9166d9a3f66402664431ed318b6c52366378a93ff42a15b907546c6"
+hash = "d44b8bd74fb5fca2281d98790da6b6efcd13fdbadf08ee770e201a5b242a6054"
 
 [[files]]
 file = "mods/prototech-machines.jar"
-hash = "75e9ec995218444e949db356726264bbae42e1808842a883dbd67167dad00618"
+hash = "cfbfdd98a520363524a8df63a01544d609e3c4463f140c299fb9513390a8d04f"
 
 [[files]]
 file = "mods/prototech-logistics.jar"
-hash = "5c102930e36000d60408150ba0a2b21ffa2b3307db2d552566f7425a483fca4c"
+hash = "55bf20d06f6d68bf338d4e087ae1c9b1a7dd646a2e1718c55b4186fca532c762"
 
 [[files]]
 file = "mods/prototech-android.jar"
-hash = "8029931ebc40213c9913dad6cf3046776bba205431765091a8ead49f60e0fdbf"
+hash = "4ceb9247b7d20f689e881e53aa042e190ae19fc4db38a3a8d93ec26c28355fe4"
 
 [[files]]
 file = "mods/prototech-ui.jar"
-hash = "03f92857c4eef235496ce90048d24ed0853841b41f02c8394db6878a5821ce5f"
+hash = "bfc8f4818462edffece09f1b16ec746f2a851e1c3e2dda345d5bdc58ce9ba8f4"
 
 [[files]]
 file = "mods/prototech-quests.jar"
-hash = "ab52952e4b4748ccef917c02dce4b1065b1ece8adf8c9411ad756bb00edb28e8"
+hash = "dfcd682f56a04ec0ab53dcf4c6734c7275eeca46c677b0f78f356da8c32c61b4"
 
 [[files]]
 file = "mods/prototech-boot.jar"
-hash = "b7172574f6c010bbb8318ad67d0349863a2a625607ab011b862eb2a5a01beb7e"
+hash = "b98950eec296be0e2e207b9e892489ad71a6fb72cb2ff4f7aed9ce5f86b29f93"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -50,11 +50,11 @@ hash = "9c740667d5404ccd4d62125cfa694e770fec9be343938b79e0e197bba5214c6b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a3b093930167c6a6a64908dc2a170176244d2b40b3050602fc2399e021175c00"
+hash = "45fd0edca5865344c3d557522dcfb7c85fe700eb149b1beac8a372088d595c9d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "bf6c80d73ddbce8f80ecd6964181b993153cb712ab68edfc1f20de4e94a5c986"
+hash = "a0fab4b417887e8dec2674c2bd9eb8f5e08d5763b1de23c17131963c38a61260"
 
 [[files]]
 file = "config/betterzoom-client.toml"

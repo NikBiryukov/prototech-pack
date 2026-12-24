@@ -85,11 +85,11 @@
     "Starting with nothing? Collect 14 protomatter. Compact four into one block and drop it onto the other ten in a single pile."
   ]
   quest.5074020000000102.title: "First Stroke"
-  quest.5074020000000102.quest_subtitle: "Use the handle on the right"
+  quest.5074020000000102.quest_subtitle: "Turn the handle on top"
   quest.5074020000000102.quest_desc: [
-    "Place the press and face it. Right-click the flat base with one piece of light or dark matter."
+    "Place the press and face it. Right-click the table of the press with one piece of light or dark matter."
     "{image:prototech_quests:textures/press/lever.png width:120 height:68 align:center}"
-    "Right-click the purple handle on the right. Wait for the plate to rise, then right-click the base to collect your part. Your hand can stay full."
+    "Right-click the handle on top of the screw. Wait for the screw to rise, then right-click the table to collect your part. Your hand can stay full."
     ""
     "This task counts the first pull of the handle. Make the two parts in either order."
   ]
@@ -98,14 +98,14 @@
   quest.5074020000000103.quest_desc: [
     "If your first stroke used light matter, collect the conductor from the base. Otherwise, load one light piece and pull the handle."
     "{image:prototech_quests:textures/press/conductor.png width:120 height:68 align:center}"
-    "When Jade shows that the part is ready, right-click the base to take it. A free inventory slot is enough."
+    "When Jade shows that the part is ready, right-click the table to take it. A free inventory slot is enough."
   ]
   quest.5074020000000104.title: "Dense Plate"
   quest.5074020000000104.quest_subtitle: "Press one piece of dark matter"
   quest.5074020000000104.quest_desc: [
     "One piece of dark matter makes a dense plate. If the plate is already on the press, just take it."
     "{image:prototech_quests:textures/press/plate.png width:120 height:68 align:center}"
-    "Loaded the wrong piece? Right-click the base again before pulling the handle. You can put the other material in immediately."
+    "Loaded the wrong piece? Right-click the table again before turning the handle. You can put the other material in immediately."
   ]
   chapter.5074030000000001.title: "First Line"
   task.5074030000000204.title: "Extract protomatter with the extractor"
@@ -116,7 +116,7 @@
     "{image:prototech_quests:textures/line/burner.png width:120 height:68 align:center}"
     "Fill the top row with plates. Put conductors at the sides of the second row. The compacted block goes to the bottom centre, with plates on both sides."
     ""
-    "The burner turns matter into FE energy. One protomatter gives 400 FE. Fuel goes in through the window or by pipe from above. Energy leaves through the copper socket at the back."
+    "The burner turns matter into FE energy. One protomatter gives 400 FE. Fuel goes in through the window or by pipe from above. Energy leaves through the light-coloured socket at the back."
   ]
   quest.5074030000000102.title: "Extractor"
   quest.5074030000000102.quest_subtitle: "Build a miner for the wall"
@@ -139,7 +139,7 @@
   quest.5074030000000104.quest_desc: [
     "Hang the extractor on a vertical wall of your sector, one block above the floor: the cable comes to it from below. Its back will face the wall."
     "{image:prototech_quests:textures/line/power.png width:120 height:68 align:center}"
-    "Put a cable under the extractor. Lead it to the back of the burner, to the copper socket. The firebox of the burner looks the other way."
+    "Put a cable under the extractor. Lead it to the back of the burner, to the light-coloured socket. The firebox of the burner looks the other way."
     ""
     "Put one protomatter into the burner. In four seconds the extractor will produce the first unit. The Jade tooltip shows the progress and what is inside. Take the product with an empty hand: right-click the extractor."
   ]
